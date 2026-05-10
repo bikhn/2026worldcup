@@ -1,0 +1,64 @@
+{
+    "hero": {
+        "title": "2026 FIFA World Cup",
+        "subtitle": "United States · Canada · Mexico",
+        "dates": "June 11 - July 19, 2026"
+    },
+    "nav": {
+        "home": "Home",
+        "teams": "Teams",
+        "schedule": "Schedule",
+        "standings": "Standings",
+        "language": "EN/中"
+    },
+    "teams": {
+        "title": "Participating Teams",
+        "subtitle": "48 teams from 6 confederations",
+        "viewDetails": "View Details",
+        "players": "Players",
+        "coach": "Coach",
+        "group": "Group"
+    },
+    "players": {
+        "title": "Star Players",
+        "subtitle": "World's finest footballers",
+        "position": "Position",
+        "age": "Age",
+        "club": "Club",
+        "nationality": "Nationality"
+    },
+    "schedule": {
+        "title": "Match Schedule",
+        "subtitle": "All 104 matches across 16 host cities",
+        "groupStage": "Group Stage",
+        "knockout": "Knockout Stage",
+        "round48": "Round of 48",
+        "round32": "Round of 32",
+        "round16": "Round of 16",
+        "quarter": "Quarterfinals",
+        "semi": "Semifinals",
+        "third": "Third Place",
+        "final": "Final",
+        "venue": "Venue",
+        "time": "Time",
+        "score": "Score"
+    },
+    "standings": {
+        "title": "Group Standings",
+        "subtitle": "Current group stage standings",
+        "group": "Group",
+        "stageLabel": "Standings",
+        "played": "P",
+        "won": "W",
+        "drawn": "D",
+        "lost": "L",
+        "goalsFor": "GF",
+        "goalsAgainst": "GA",
+        "goalDifference": "GD",
+        "points": "Pts"
+    },
+    "footer": {
+        "rights": "All rights reserved",
+        "fifa": "FIFA World Cup 2026™"
+    }
+}

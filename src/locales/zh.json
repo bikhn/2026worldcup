@@ -1,0 +1,64 @@
+{
+    "hero": {
+        "title": "2026年国际足联世界杯",
+        "subtitle": "美国 · 加拿大 · 墨西哥",
+        "dates": "2026年6月11日 - 7月19日"
+    },
+    "nav": {
+        "home": "首页",
+        "teams": "参赛球队",
+        "schedule": "比赛日程",
+        "standings": "积分榜",
+        "language": "EN/中"
+    },
+    "teams": {
+        "title": "参赛球队",
+        "subtitle": "来自6个洲际联合会的48支球队",
+        "viewDetails": "查看详情",
+        "players": "球员名单",
+        "coach": "主教练",
+        "group": "分组"
+    },
+    "players": {
+        "title": "球星介绍",
+        "subtitle": "世界顶级足球运动员",
+        "position": "位置",
+        "age": "年龄",
+        "club": "俱乐部",
+        "nationality": "国籍"
+    },
+    "schedule": {
+        "title": "比赛日程",
+        "subtitle": "16个主办城市的全部104场比赛",
+        "groupStage": "小组赛",
+        "knockout": "淘汰赛",
+        "round48": "48强赛",
+        "round32": "32强赛",
+        "round16": "16强赛",
+        "quarter": "四分之一决赛",
+        "semi": "半决赛",
+        "third": "三四名决赛",
+        "final": "决赛",
+        "venue": "场馆",
+        "time": "时间",
+        "score": "比分"
+    },
+    "standings": {
+        "title": "小组积分榜",
+        "subtitle": "当前小组赛积分排名",
+        "group": "分组",
+        "stageLabel": "排名",
+        "played": "场次",
+        "won": "胜",
+        "drawn": "平",
+        "lost": "负",
+        "goalsFor": "进球",
+        "goalsAgainst": "失球",
+        "goalDifference": "净胜球",
+        "points": "积分"
+    },
+    "footer": {
+        "rights": "版权所有",
+        "fifa": "2026年国际足联世界杯™"
+    }
+}
